@@ -78,7 +78,6 @@ class CustomCalendar(QWidget):
         # Bouton précédent (mois -1)
         self.prev_button = QPushButton("◀")
         self.prev_button.setFixedSize(30, 30)
-        print(self.colors)
         self.prev_button.setStyleSheet(f"""
             QPushButton {{
                 background-color: transparent;
